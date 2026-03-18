@@ -1,0 +1,20 @@
+<template>
+    <lightning-card title="Call Apex Imperatively">
+            <div>
+                <lightning-button label="GetAccounts" onclick={Handler}>                  
+                </lightning-button>
+            </div>
+                   <div>
+                <lightning-button label="Disable" onclick={Disable}>                  
+                </lightning-button>
+            </div>
+
+           <template if:true={accounts}>
+              <template for:each={accounts} for:item='account'>
+                <div key={account.Id}>
+                    <p>{account.Name}</p>
+                </div>
+              </template>
+           </template>
+    </lightning-card>
+</template>
